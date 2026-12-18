@@ -76,7 +76,7 @@ If you use Okati in research, please cite:
 
 ## License
 
-Okati is licensed under the PolyForm Noncommercial License 1.0.0. It is free for individuals and for noncommercial use, including research. Commercial use needs a separate license from the author.
+Okati is released under the MIT License. See LICENSE.
 
 Copyright Sankalp Gunturi, 2026.
 

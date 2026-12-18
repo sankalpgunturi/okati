@@ -3,7 +3,7 @@
   "version": "0.1.1",
   "description": "Act on the web from a CLI, so an agent never has to open a browser.",
   "homepage": "https://okati.sh",
-  "license": "PolyForm-Noncommercial-1.0.0",
+  "license": "MIT",
   "type": "module",
   "bin": {
     "okati": "okati.mjs"

@@ -895,7 +895,7 @@ Suite 257/257. Score stays 8.8.
 
 cursor-agent (Grok 4.6, `--force --trust`) on the ten tasks: 10/10, 2.1
 turns. With gpt-4o-mini, gpt-4o and Claude Haiku that is four families and
-forty correct runs (docs/four-metrics.md). LICENSE: PolyForm Noncommercial
+forty correct runs (docs/four-metrics.md). LICENSE: MIT
 1.0.0 with the Required Notice (Sankalp's call). README cut from 614 lines
 to 115, agent-first; the DevTools comparison in README and the metrics doc
 corrected to the measured 5 vs 68 turns and 57k vs 3.1M input tokens (the
