@@ -1,0 +1,314 @@
+{
+  "domain": "amazon.com",
+  "endpoints": [
+    {
+      "method": "POST",
+      "params": [],
+      "shape": null,
+      "status": 200,
+      "url": "http://127.0.0.1:8080/solve/status"
+    },
+    {
+      "method": "POST",
+      "params": [
+        "rshVal"
+      ],
+      "shape": null,
+      "status": 200,
+      "url": "https://www.amazon.com/dram/renderLazyLoadedStreaming"
+    },
+    {
+      "method": "GET",
+      "params": [
+        "pageType",
+        "siteVariant",
+        "alias",
+        "languageOfPreference",
+        "_"
+      ],
+      "shape": [
+        "resolvedWeblabs",
+        "responseId",
+        "rotationIntervalMs",
+        "suggestions"
+      ],
+      "status": 200,
+      "url": "https://www.amazon.com/hokuto/suggestions"
+    },
+    {
+      "method": "GET",
+      "params": [
+        "currentPageType",
+        "currentSubPageType",
+        "excludeAsin",
+        "fieldKeywords",
+        "k",
+        "keywords",
+        "search",
+        "auditEnabled",
+        "previewCampaigns",
+        "forceWidgets",
+        "searchAlias",
+        "cardJSPresent"
+      ],
+      "shape": [
+        "html",
+        "success"
+      ],
+      "status": 200,
+      "url": "https://www.amazon.com/hz/rhf"
+    },
+    {
+      "method": "POST",
+      "params": [],
+      "shape": [],
+      "status": 200,
+      "url": "https://unagi.amazon.com/1/events/com.amazon.csm.csa.prod"
+    }
+  ],
+  "loginWall": false,
+  "routes": [
+    {
+      "href": "https://www.amazon.com/#skippedLink",
+      "path": "/"
+    },
+    {
+      "href": "https://www.amazon.com/ref=nav_logo",
+      "path": "/ref=nav_logo"
+    },
+    {
+      "href": "https://www.amazon.com/customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang",
+      "path": "/customer-preferences/edit"
+    },
+    {
+      "href": "https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2F%3Fref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0",
+      "path": "/ap/signin"
+    },
+    {
+      "href": "https://www.amazon.com/gp/css/order-history?ref_=nav_orders_first",
+      "path": "/gp/css/order-history"
+    },
+    {
+      "href": "https://www.amazon.com/gp/cart/view.html?ref_=nav_cart",
+      "path": "/gp/cart/view.html"
+    },
+    {
+      "href": "https://www.amazon.com/ap/register?openid.return_to=https%3A%2F%2Fwww.amazon.com%2F%3F_encoding%3DUTF8%26ref_%3Dnav_newcust&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0",
+      "path": "/ap/register"
+    },
+    {
+      "href": "https://www.amazon.com/hz/wishlist/ls?triggerElementID=createList&ref_=nav_ListFlyout_navFlyout_createList_lv_redirect",
+      "path": "/hz/wishlist/ls"
+    },
+    {
+      "href": "https://www.amazon.com/registries?ref_=nav_ListFlyout_find",
+      "path": "/registries"
+    },
+    {
+      "href": "https://www.amazon.com/gp/css/homepage.html?ref_=nav_AccountFlyout_ya",
+      "path": "/gp/css/homepage.html"
+    },
+    {
+      "href": "https://www.amazon.com/hz/mobile/mission?ref_=nav_AccountFlyout_ci_mcx_mi_d_nf",
+      "path": "/hz/mobile/mission"
+    },
+    {
+      "href": "https://www.amazon.com/gp/yourstore?ref_=nav_AccountFlyout_recs",
+      "path": "/gp/yourstore"
+    },
+    {
+      "href": "https://www.amazon.com/gp/history?ref_=nav_AccountFlyout_browsinghistory",
+      "path": "/gp/history"
+    },
+    {
+      "href": "https://www.amazon.com/slc/hub?ref_=nav_AccountFlyout_sl_ph_navflyout",
+      "path": "/slc/hub"
+    },
+    {
+      "href": "https://www.amazon.com/b/?node=12766669011&ld=AZUSSOA-yaflyout&ref_=nav_AccountFlyout_cs_sell",
+      "path": "/b/"
+    },
+    {
+      "href": "https://www.amazon.com/credit/landing?ref_=nav_AccountFlyout_ya_amazon_cc_landing_ms",
+      "path": "/credit/landing"
+    },
+    {
+      "href": "https://www.amazon.com/gp/video/watchlist?ref_=nav_AccountFlyout_ywl",
+      "path": "/gp/video/watchlist"
+    },
+    {
+      "href": "https://www.amazon.com/gp/video/library?ref_=nav_AccountFlyout_yvl",
+      "path": "/gp/video/library"
+    },
+    {
+      "href": "https://www.amazon.com/gp/kindle/ku/ku_central?ref_=nav_AccountFlyout_ku",
+      "path": "/gp/kindle/ku/ku_central"
+    },
+    {
+      "href": "https://www.amazon.com/hz/mycd/myx?pageType=content&ref_=nav_AccountFlyout_myk",
+      "path": "/hz/mycd/myx"
+    },
+    {
+      "href": "https://www.amazon.com/gp/subscribe-and-save/manager/viewsubscriptions?ref_=nav_AccountFlyout_sns",
+      "path": "/gp/subscribe-and-save/manager/viewsubscriptions"
+    },
+    {
+      "href": "https://www.amazon.com/hz5/yourmembershipsandsubscriptions?ref_=nav_AccountFlyout_digital_subscriptions",
+      "path": "/hz5/yourmembershipsandsubscriptions"
+    },
+    {
+      "href": "https://www.amazon.com/gp/subs/primeclub/account/homepage.html?ref_=nav_AccountFlyout_prime",
+      "path": "/gp/subs/primeclub/account/homepage.html"
+    },
+    {
+      "href": "https://www.amazon.com/gp/browse.html?node=11261610011&ref_=nav_AccountFlyout_b2b_reg_bottom",
+      "path": "/gp/browse.html"
+    },
+    {
+      "href": "https://www.amazon.com/hz/contact-us?ref_=nav_AccountFlyout_CS",
+      "path": "/hz/contact-us"
+    },
+    {
+      "href": "https://www.amazon.com/primebigdealdays?ref_=nav_cs_td_pbdd_dt_cr",
+      "path": "/primebigdealdays"
+    },
+    {
+      "href": "https://www.amazon.com/fmc/grocery-gateway?gsc=fe16aGPfFs46S&ref_=nav_cs_groceries",
+      "path": "/fmc/grocery-gateway"
+    },
+    {
+      "href": "https://www.amazon.com/coupons?ref_=nav_cs_coupons",
+      "path": "/coupons"
+    },
+    {
+      "href": "https://www.amazon.com/automotive-auto-truck-replacements-parts/b/?ie=UTF8&node=15684181&ref_=nav_cs_automotive",
+      "path": "/automotive-auto-truck-replacements-parts/b/"
+    },
+    {
+      "href": "https://www.amazon.com/home-garden-kitchen-furniture-bedding/b/?ie=UTF8&node=1055398&ref_=nav_cs_home",
+      "path": "/home-garden-kitchen-furniture-bedding/b/"
+    },
+    {
+      "href": "https://www.amazon.com/prime?ref_=nav_cs_primelink_nonmember",
+      "path": "/prime"
+    },
+    {
+      "href": "https://www.amazon.com/computer-video-games-hardware-accessories/b/?ie=UTF8&node=468642&ref_=nav_cs_video_games",
+      "path": "/computer-video-games-hardware-accessories/b/"
+    },
+    {
+      "href": "https://www.amazon.com/baby-car-seats-strollers-bedding/b/?ie=UTF8&node=165796011&ref_=nav_cs_baby",
+      "path": "/baby-car-seats-strollers-bedding/b/"
+    },
+    {
+      "href": "https://www.amazon.com/alm/storefront?almBrandId=VUZHIFdob2xlIEZvb2Rz&ref_=nav_cs_whole_foods",
+      "path": "/alm/storefront"
+    },
+    {
+      "href": "https://www.amazon.com/gp/new-releases/?ref_=nav_cs_newreleases",
+      "path": "/gp/new-releases/"
+    },
+    {
+      "href": "https://www.amazon.com/sports-outdoors/b/?ie=UTF8&node=3375251&ref_=nav_cs_sports",
+      "path": "/sports-outdoors/b/"
+    },
+    {
+      "href": "https://www.amazon.com/Audible-Books-and-Originals/b/?ie=UTF8&node=18145289011&ref_=nav_cs_audible",
+      "path": "/Audible-Books-and-Originals/b/"
+    },
+    {
+      "href": "https://www.amazon.com/amazon-fashion/b/?ie=UTF8&node=7141123011&ref_=nav_cs_fashion",
+      "path": "/amazon-fashion/b/"
+    },
+    {
+      "href": "https://www.amazon.com/toys/b/?ie=UTF8&node=165793011&ref_=nav_cs_toys",
+      "path": "/toys/b/"
+    },
+    {
+      "href": "https://www.amazon.com/music/player?ref_=nav_cs_music",
+      "path": "/music/player"
+    }
+  ],
+  "seededAt": "2026-09-16T22:22:20.739Z",
+  "title": "Amazon.com. Spend less. Smile more.",
+  "verbs": {
+    "account": {
+      "action": "https://www.amazon.com/customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang",
+      "args": [],
+      "method": "GET",
+      "source": "route"
+    },
+    "cart": {
+      "action": "https://www.amazon.com/gp/cart/view.html?ref_=nav_cart",
+      "args": [],
+      "method": "GET",
+      "source": "route",
+      "contract": {
+        "format": 1,
+        "verified": true,
+        "verifiedAt": "2026-09-16T00:00:00.000Z",
+        "schema": "schemas/amazon.com/v1/cart.json",
+        "how": "hand-compiled from live traffic; see docs/amazon-protocol.md"
+      }
+    },
+    "login": {
+      "action": "https://www.amazon.com/ap/signin?openid.return_to=https%3A%2F%2Fwww.amazon.com%2F%3Fref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0",
+      "args": [],
+      "method": "GET",
+      "source": "route"
+    },
+    "orders": {
+      "action": "https://www.amazon.com/gp/css/order-history?ref_=nav_orders_first",
+      "args": [],
+      "method": "GET",
+      "source": "route",
+      "contract": {
+        "format": 1,
+        "verified": true,
+        "verifiedAt": "2026-09-16T00:00:00.000Z",
+        "schema": "schemas/amazon.com/v1/orders.json",
+        "how": "hand-compiled from live traffic; see docs/amazon-protocol.md"
+      }
+    },
+    "register": {
+      "action": "https://www.amazon.com/ap/register?openid.return_to=https%3A%2F%2Fwww.amazon.com%2F%3F_encoding%3DUTF8%26ref_%3Dnav_newcust&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=usflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0",
+      "args": [],
+      "method": "GET",
+      "source": "route"
+    },
+    "search": {
+      "action": "https://www.amazon.com/s/ref=nb_sb_noss",
+      "args": [
+        "url",
+        "field-keywords"
+      ],
+      "fields": [
+        {
+          "name": "url",
+          "required": false,
+          "type": "select-one"
+        },
+        {
+          "name": "field-keywords",
+          "required": false,
+          "type": "text"
+        }
+      ],
+      "method": "GET",
+      "source": "form",
+      "contract": {
+        "format": 1,
+        "verified": true,
+        "verifiedAt": "2026-09-16T00:00:00.000Z",
+        "schema": "schemas/amazon.com/v1/search.json",
+        "how": "hand-compiled from live traffic; see docs/amazon-protocol.md"
+      }
+    },
+    "wishlist": {
+      "action": "https://www.amazon.com/hz/wishlist/ls?triggerElementID=createList&ref_=nav_ListFlyout_navFlyout_createList_lv_redirect",
+      "args": [],
+      "method": "GET",
+      "source": "route"
+    }
+  }
+}

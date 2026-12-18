@@ -1,0 +1,37 @@
+[
+  {
+    "label": "m1_nav_product",
+    "name": "navigate_page",
+    "ms": 3396,
+    "bytes": 181,
+    "err": ""
+  },
+  {
+    "label": "m2_snapshot_product",
+    "name": "take_snapshot",
+    "ms": 130,
+    "bytes": 240410,
+    "err": ""
+  },
+  {
+    "label": "m4_click_add",
+    "name": "click",
+    "ms": 2318,
+    "bytes": 158,
+    "err": ""
+  },
+  {
+    "label": "m5_nav_cart",
+    "name": "navigate_page",
+    "ms": 1585,
+    "bytes": 158,
+    "err": ""
+  },
+  {
+    "label": "m6_snapshot_cart",
+    "name": "take_snapshot",
+    "ms": 65,
+    "bytes": 78194,
+    "err": ""
+  }
+]

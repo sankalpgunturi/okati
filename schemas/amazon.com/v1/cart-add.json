@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "site": "amazon.com",
+  "operation": "cart add",
+  "capturedAt": "2026-09-16",
+  "capturedHow": "CDP/Playwright capture of a live signed-in Browserbase Chromium 153 session, then replayed from a Node process on a separate residential IP",
+  "request": {
+    "method": "POST",
+    "origin": "https://www.amazon.com",
+    "path": "/cart/add-to-cart/{ref}",
+    "pathParams": [
+      {
+        "name": "ref",
+        "classification": "constant",
+        "value": "ref=dp_start-bbf_1_glance",
+        "note": "Copied off the product form’s own action attribute; the suffix is a tracking ref and any valid one is accepted."
+      }
+    ],
+    "query": [],
+    "body": {
+      "encoding": "application/x-www-form-urlencoded",
+      "construction": "Serialize every <input> inside the product page form that owns name=\"submit.add-to-cart\", MINUS every submit.* field except submit.add-to-cart itself.",
+      "observedFieldCount": 40,
+      "sessionBound": [
+        {
+          "name": "anti-csrftoken-a2z",
+          "classification": "csrf",
+          "from": "the product page, rotates per page load"
+        },
+        {
+          "name": "session-id",
+          "classification": "session",
+          "from": "the product page form, matches the session-id cookie"
+        },
+        {
+          "name": "offerListingID",
+          "classification": "ephemeral",
+          "from": "the product page, encodes the specific offer and expires"
+        },
+        {
+          "name": "items[0.base][offerListingId]",
+          "classification": "ephemeral",
+          "from": "the same value under the modern field name"
+        }
+      ],
+      "input": [
+        {
+          "name": "ASIN",
+          "classification": "input"
+        },
+        {
+          "name": "items[0.base][asin]",
+          "classification": "input"
+        },
+        {
+          "name": "items[0.base][quantity]",
+          "classification": "input",
+          "default": "1"
+        },
+        {
+          "name": "quantity",
+          "classification": "input",
+          "default": "1"
+        }
+      ],
+      "forbidden": [
+        {
+          "name": "submit.buy-now",
+          "why": "PLACES A REAL ORDER. It ships in the same form, immediately after submit.add-to-cart. A naive form serializer would send it."
+        },
+        {
+          "name": "submit.add-to-registry.wishlist",
+          "why": "Writes to a wish list, which is not what the command says it does."
+        }
+      ]
+    },
+    "headers": {
+      "required": [
+        "cookie",
+        "content-type"
+      ],
+      "recommended": [
+        "origin",
+        "referer",
+        "user-agent"
+      ],
+      "values": {
+        "content-type": "application/x-www-form-urlencoded",
+        "origin": "https://www.amazon.com",
+        "referer": "https://www.amazon.com/dp/{asin}"
+      }
+    }
+  },
+  "session": {
+    "kind": "cookie+form-csrf",
+    "cookies": [
+      "session-id",
+      "session-id-time",
+      "session-token",
+      "ubid-main",
+      "at-main",
+      "sess-at-main",
+      "x-main",
+      "sst-main",
+      "sso-state-main",
+      "lc-main",
+      "i18n-prefs",
+      "csm-hit",
+      "sid",
+      "skin",
+      "rx",
+      "rxc",
+      "cmc",
+      "aws-waf-token"
+    ],
+    "csrf": "anti-csrftoken-a2z, read from the product page on every add"
+  },
+  "response": {
+    "type": "text/html",
+    "observedKb": 842
+  },
+  "success": {
+    "verifyBy": "read /gp/cart/view.html afterwards and require the ASIN to be present, or its quantity to have risen",
+    "note": "The add POST returns 200 on requests that change nothing. Never treat its status as the outcome."
+  },
+  "fallbackTriggers": [
+    "HTTP status is not 200",
+    "response matches the robot-check predicate (Enter the characters you see below / api-services-support@amazon.com)",
+    "response redirects to /ap/signin, which means the cookie jar is stale",
+    "the success predicate below finds fewer than minCount matches",
+    "the product page has no form containing submit.add-to-cart (a variation parent, or an unavailable item)",
+    "the anti-csrftoken-a2z or offerListingID field is absent from that form",
+    "the cart read afterwards does not show the item"
+  ],
+  "gotchas": [
+    "The form’s declared action is /gp/product/handle-buy-box/{ref} and that URL returns 404. Amazon’s own JavaScript rewrites it to /cart/add-to-cart/{ref} before submitting, so the real endpoint appears nowhere in the markup and is observable only in the traffic.",
+    "A hand-built five-field body (csrf, ASIN, offerListingID, quantity, submit.add-to-cart) returns 400. The items[0.base][...] group is not optional."
+  ],
+  "timings": {
+    "browserCommandMs": 11800,
+    "directMs": 365
+  }
+}

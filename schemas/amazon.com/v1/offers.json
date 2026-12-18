@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "site": "amazon.com",
+  "operation": "offers",
+  "capturedAt": "2026-09-16",
+  "capturedHow": "CDP/Playwright capture of a live signed-in Browserbase Chromium 153 session, then replayed from a Node process on a separate residential IP",
+  "request": {
+    "method": "GET",
+    "origin": "https://www.amazon.com",
+    "path": "/gp/product/ajax/aodAjaxMain/ref=auto_load_aod",
+    "pathParams": [],
+    "query": [
+      {
+        "name": "asin",
+        "classification": "input",
+        "required": true
+      },
+      {
+        "name": "pc",
+        "classification": "constant",
+        "value": "dp",
+        "required": true
+      }
+    ],
+    "body": null,
+    "headers": {
+      "required": [
+        "cookie"
+      ],
+      "recommended": [
+        "user-agent",
+        "x-requested-with",
+        "accept"
+      ],
+      "note": "Measured on 2026-09-16: cart/view.html returned the signed-in page with cookie alone and no user-agent. The recommended set is browser camouflage, not a requirement Amazon enforced."
+    }
+  },
+  "session": {
+    "kind": "cookie",
+    "cookies": [
+      "session-id",
+      "session-id-time",
+      "session-token",
+      "ubid-main",
+      "at-main",
+      "sess-at-main",
+      "x-main",
+      "sst-main",
+      "sso-state-main",
+      "lc-main",
+      "i18n-prefs",
+      "csm-hit",
+      "sid",
+      "skin",
+      "rx",
+      "rxc",
+      "cmc",
+      "aws-waf-token"
+    ],
+    "csrf": null,
+    "note": "Public. Measured 2026-09-16 with no cookie header: 200 with the full document/fragment. The jar is used when one exists, for personalised delivery estimates, and is not required."
+  },
+  "response": {
+    "type": "text/html",
+    "observedKb": 268,
+    "note": "An HTML fragment, not a document."
+  },
+  "success": {
+    "marker": "id=\"aod-offer",
+    "minCount": 1,
+    "observedCount": 290
+  },
+  "fallbackTriggers": [
+    "HTTP status is not 200",
+    "response matches the robot-check predicate (Enter the characters you see below / api-services-support@amazon.com)",
+    "response redirects to /ap/signin, which means the cookie jar is stale",
+    "the success predicate below finds fewer than minCount matches"
+  ],
+  "supersedes": {
+    "wrongEndpoint": "/gp/offer-listing/{asin}",
+    "why": "It 301-redirects to /dp/{asin}/ref=olp-opf-redir?aod=1, a 2.9MB document that contains ZERO offers. The offers arrive afterwards in this fragment. okati was navigating to the redirect target and reading offers only because the browser then fired this request on its own."
+  },
+  "timings": {
+    "directDocumentMs": 1790,
+    "directFragmentMs": 983,
+    "documentKb": 2906,
+    "fragmentKb": 268
+  }
+}

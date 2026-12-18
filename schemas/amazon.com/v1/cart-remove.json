@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "site": "amazon.com",
+  "operation": "cart remove",
+  "capturedAt": "2026-09-16",
+  "capturedHow": "CDP/Playwright capture of a live signed-in Browserbase Chromium 153 session, then replayed from a Node process on a separate residential IP",
+  "request": {
+    "method": "POST",
+    "origin": "https://www.amazon.com",
+    "path": "/cart/ref=ox_sc_cart_actions_1",
+    "query": [],
+    "body": {
+      "encoding": "application/x-www-form-urlencoded; charset=UTF-8;",
+      "fields": [
+        {
+          "name": "submit.cart-actions",
+          "classification": "constant",
+          "value": "1"
+        },
+        {
+          "name": "pageAction",
+          "classification": "constant",
+          "value": "cart-actions"
+        },
+        {
+          "name": "actionPayload",
+          "classification": "composite",
+          "shape": "[{\"type\":\"DELETE_START\",\"payload\":{\"itemId\":\"<36-char data-itemid>\",\"list\":\"activeItems\",\"relatedItemIds\":[],\"isPrimeAsin\":false}}]"
+        },
+        {
+          "name": "hasMoreItems",
+          "classification": "constant",
+          "value": "false"
+        },
+        {
+          "name": "addressId",
+          "classification": "constant",
+          "value": ""
+        },
+        {
+          "name": "addressZip",
+          "classification": "constant",
+          "value": ""
+        },
+        {
+          "name": "displayedSavedItemNum",
+          "classification": "constant",
+          "value": "0"
+        },
+        {
+          "name": "activeItems",
+          "classification": "composite",
+          "shape": "the client’s whole view of the cart, one object per active row",
+          "note": "Reconstructed from each row’s data-* attributes; it is not published anywhere in the HTML."
+        },
+        {
+          "name": "savedItems",
+          "classification": "constant",
+          "value": "[]"
+        }
+      ],
+      "activeItemsElement": [
+        {
+          "name": "itemId",
+          "type": "string",
+          "from": "data-itemid"
+        },
+        {
+          "name": "giftable",
+          "type": "number",
+          "from": "data-giftable"
+        },
+        {
+          "name": "giftWrapped",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "quantity",
+          "type": "number",
+          "from": "data-quantity"
+        },
+        {
+          "name": "price",
+          "type": "number",
+          "from": "data-price"
+        },
+        {
+          "name": "incentivizedCartMessage",
+          "type": "string",
+          "value": ""
+        },
+        {
+          "name": "nestedItemsQuantity",
+          "type": "number",
+          "from": "data-nesteditemsquantity"
+        },
+        {
+          "name": "installments",
+          "type": "string",
+          "value": ""
+        },
+        {
+          "name": "isSelected",
+          "type": "number",
+          "from": "data-isSelected"
+        },
+        {
+          "name": "unifiedDeliveryMessage",
+          "type": "string",
+          "from": "data-unifiedDeliveryMessage, HTML-entity decoded"
+        },
+        {
+          "name": "showLineLevelRecommender",
+          "type": "number",
+          "from": "data-showlinelevelrecommender"
+        },
+        {
+          "name": "exceedsSimplificationThreshold",
+          "type": "number",
+          "from": "data-exceedssimplificationthreshold"
+        },
+        {
+          "name": "relatedItemIds",
+          "type": "array",
+          "value": []
+        }
+      ]
+    },
+    "headers": {
+      "required": [
+        "cookie",
+        "content-type",
+        "anti-csrftoken-a2z",
+        "x-requested-with"
+      ],
+      "recommended": [
+        "accept",
+        "referer",
+        "user-agent"
+      ],
+      "values": {
+        "x-requested-with": "XMLHttpRequest",
+        "accept": "application/json, text/javascript, */*; q=0.01",
+        "referer": "https://www.amazon.com/gp/cart/view.html"
+      },
+      "note": "Unlike cart add, the CSRF token travels in a HEADER, not in the body."
+    }
+  },
+  "session": {
+    "kind": "cookie+header-csrf",
+    "cookies": [
+      "session-id",
+      "session-id-time",
+      "session-token",
+      "ubid-main",
+      "at-main",
+      "sess-at-main",
+      "x-main",
+      "sst-main",
+      "sso-state-main",
+      "lc-main",
+      "i18n-prefs",
+      "csm-hit",
+      "sid",
+      "skin",
+      "rx",
+      "rxc",
+      "cmc",
+      "aws-waf-token"
+    ],
+    "csrf": "anti-csrftoken-a2z from <meta id=\"cart-sp-csrf\"> on the cart page"
+  },
+  "response": {
+    "type": "application/json"
+  },
+  "success": {
+    "verifyBy": "read /gp/cart/view.html afterwards; require the target itemId to be gone and the exact pre-read set of non-target itemIds, ASINs, and quantities to remain",
+    "note": "This endpoint returns 200 with a complete, valid-looking manipulation response for requests it silently ignores. Four separate wrong bodies all got 200. Only the cart proves it, and target absence alone cannot distinguish a correct one-row deletion from a total wipe."
+  },
+  "fallbackTriggers": [
+    "HTTP status is not 200",
+    "response matches the robot-check predicate (Enter the characters you see below / api-services-support@amazon.com)",
+    "response redirects to /ap/signin, which means the cookie jar is stale",
+    "the success predicate below finds fewer than minCount matches",
+    "the cart-sp-csrf meta tag is missing from the cart page",
+    "any visible active cart row is missing itemId, ASIN, quantity, price, giftable, or isSelected before POST",
+    "the itemId is not in the cart",
+    "the pre-POST snapshot contains duplicate itemIds"
+  ],
+  "gotchas": [
+    "The action type is the literal string \"DELETE_START\". Both \"delete-active\" and \"deleteActive\" return 200 and do nothing.",
+    "Every flag in an activeItems element is a NUMBER 1/0, not a boolean, and price is a number, not the string the attribute holds. Sending booleans and a string price returns 200 and does nothing.",
+    "The cart page carries 23 anti-csrftoken-a2z occurrences. Taking the first one finds a 60-character glow-modal token and earns a 403; the cart-sp-csrf one is 104 characters.",
+    "Once the POST is attempted, a transport error or preservation mismatch is terminal preservation_failed. Never open the browser and issue a second delete from an unknown cart state."
+  ],
+  "timings": {
+    "browserCommandMs": 4700,
+    "directMs": 424
+  }
+}

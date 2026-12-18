@@ -1,0 +1,8 @@
+[
+ {"label":"c1_new_page_search","name":"new_page","args":{"url":"https://www.amazon.com/s?k=anker+usb+c+cable"}},
+ {"label":"c2_snapshot_search","name":"take_snapshot","args":{"pageId":2}},
+ {"label":"c3_nav_product","name":"navigate_page","args":{"pageId":2,"url":"https://www.amazon.com/dp/B09LCJPZ1P"}},
+ {"label":"c4_snapshot_product","name":"take_snapshot","args":{"pageId":2}},
+ {"label":"c5_nav_offers","name":"navigate_page","args":{"pageId":2,"url":"https://www.amazon.com/gp/offer-listing/B09LCJPZ1P"}},
+ {"label":"c6_snapshot_offers","name":"take_snapshot","args":{"pageId":2}}
+]

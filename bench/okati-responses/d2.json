@@ -1,0 +1,157 @@
+{
+  "ok": true,
+  "command": "search",
+  "query": "anker usb c cable",
+  "count": 15,
+  "sponsoredSkipped": 6,
+  "via": "direct",
+  "ms": 1093,
+  "results": [
+    {
+      "n": 1,
+      "asin": "B09LCJPZ1P",
+      "title": "Anker",
+      "price": 9.99,
+      "was": 12.99,
+      "rating": 4.7,
+      "reviews": 33600,
+      "boughtPastMonth": 10000,
+      "badge": "Overall Pick"
+    },
+    {
+      "n": 2,
+      "asin": "B088NRLMPV",
+      "title": "Anker",
+      "price": 9.99,
+      "rating": 4.7,
+      "reviews": 88400,
+      "boughtPastMonth": 10000
+    },
+    {
+      "n": 3,
+      "asin": "B0CFZDHRPP",
+      "title": "Anker",
+      "price": 19.99,
+      "rating": 4.7,
+      "reviews": 88400,
+      "boughtPastMonth": 5000
+    },
+    {
+      "n": 4,
+      "asin": "B0CD22ZPPX",
+      "title": "Anker",
+      "price": 22.99,
+      "rating": 4.6,
+      "reviews": 4600,
+      "boughtPastMonth": 3000
+    },
+    {
+      "n": 5,
+      "asin": "B09LCD851Z",
+      "title": "Anker",
+      "price": 13.59,
+      "rating": 4.7,
+      "reviews": 33600,
+      "boughtPastMonth": 6000,
+      "badge": "Previously viewed"
+    },
+    {
+      "n": 6,
+      "asin": "B07DC5PPFV",
+      "title": "Anker",
+      "price": 9.99,
+      "rating": 4.7,
+      "reviews": 148000,
+      "boughtPastMonth": 10000
+    },
+    {
+      "n": 7,
+      "asin": "B09LCMVB3F",
+      "title": "Anker",
+      "price": 18.99,
+      "rating": 4.7,
+      "reviews": 31400,
+      "boughtPastMonth": 2000
+    },
+    {
+      "n": 8,
+      "asin": "B0CCRNJ7Y4",
+      "title": "Anker",
+      "price": 18.99,
+      "was": 19.99,
+      "rating": 4.7,
+      "reviews": 33600,
+      "boughtPastMonth": 6000,
+      "badge": "Previously viewed"
+    },
+    {
+      "n": 9,
+      "asin": "B0CZ43567W",
+      "title": "Anker",
+      "price": 21.99,
+      "rating": 4.8,
+      "reviews": 4400,
+      "boughtPastMonth": 5000
+    },
+    {
+      "n": 10,
+      "asin": "B0D4Z9RPT8",
+      "title": "Anker",
+      "price": 34.99,
+      "rating": 4.8,
+      "reviews": 3400,
+      "boughtPastMonth": 6000
+    },
+    {
+      "n": 11,
+      "asin": "B0DG2PKSVK",
+      "title": "Anker",
+      "price": 9.99,
+      "was": 13.99,
+      "rating": 4.7,
+      "reviews": 2400,
+      "boughtPastMonth": 1000,
+      "badge": "Deal selling fast"
+    },
+    {
+      "n": 12,
+      "asin": "B0CCXT4QZR",
+      "title": "Anker",
+      "price": 16.99,
+      "rating": 4.6,
+      "reviews": 4600,
+      "boughtPastMonth": 2000
+    },
+    {
+      "n": 13,
+      "asin": "B088N7KPZN",
+      "title": "Anker",
+      "price": 12.99,
+      "rating": 4.7,
+      "reviews": 88400,
+      "boughtPastMonth": 8000
+    },
+    {
+      "n": 14,
+      "asin": "B0CZ3L9C1J",
+      "title": "Anker",
+      "price": 19.99,
+      "rating": 4.8,
+      "reviews": 4400,
+      "boughtPastMonth": 2000
+    },
+    {
+      "n": 15,
+      "asin": "B0G1XSY4BJ",
+      "title": "Anker",
+      "price": 25.99,
+      "rating": 4.8,
+      "reviews": 4400,
+      "boughtPastMonth": 4000
+    }
+  ],
+  "next": [
+    "okati amazon.com product B09LCJPZ1P",
+    "okati amazon.com cart add B09LCJPZ1P"
+  ]
+}

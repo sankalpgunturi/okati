@@ -1,0 +1,10 @@
+node_modules/
+.okati/
+.env
+*.har
+capture-*.json
+.probe/out/
+service/client-bundle.mjs
+
+# benchmark captures hold real account data
+bench/*.txt

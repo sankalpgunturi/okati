@@ -1,0 +1,9 @@
+[
+ {"label":"n1_nav_cart","name":"navigate_page","args":{"pageId":1,"url":"https://www.amazon.com/gp/cart/view.html"}},
+ {"label":"n2_snapshot_cart","name":"take_snapshot","args":{"pageId":1}},
+ {"label":"n3_find_del","findUid":"uid=(\\S+) button \"Delete Anker USB C to USB C Cable","from":"n2_snapshot_cart","as":"DEL"},
+ {"label":"n4_click_delete","name":"click","args":{"pageId":1,"uid":"${DEL}"}},
+ {"sleep":2500},
+ {"label":"n5_nav_cart","name":"navigate_page","args":{"pageId":1,"url":"https://www.amazon.com/gp/cart/view.html"}},
+ {"label":"n6_snapshot_cart","name":"take_snapshot","args":{"pageId":1}}
+]

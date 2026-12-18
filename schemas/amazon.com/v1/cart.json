@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "site": "amazon.com",
+  "operation": "cart",
+  "capturedAt": "2026-09-16",
+  "capturedHow": "CDP/Playwright capture of a live signed-in Browserbase Chromium 153 session, then replayed from a Node process on a separate residential IP",
+  "request": {
+    "method": "GET",
+    "origin": "https://www.amazon.com",
+    "path": "/gp/cart/view.html",
+    "query": [],
+    "body": null,
+    "headers": {
+      "required": [
+        "cookie"
+      ],
+      "recommended": [
+        "user-agent",
+        "accept",
+        "accept-language"
+      ],
+      "note": "Measured on 2026-09-16: cart/view.html returned the signed-in page with cookie alone and no user-agent. The recommended set is browser camouflage, not a requirement Amazon enforced."
+    }
+  },
+  "session": {
+    "kind": "cookie",
+    "cookies": [
+      "session-id",
+      "session-id-time",
+      "session-token",
+      "ubid-main",
+      "at-main",
+      "sess-at-main",
+      "x-main",
+      "sst-main",
+      "sso-state-main",
+      "lc-main",
+      "i18n-prefs",
+      "csm-hit",
+      "sid",
+      "skin",
+      "rx",
+      "rxc",
+      "cmc",
+      "aws-waf-token"
+    ],
+    "csrf": null
+  },
+  "response": {
+    "type": "text/html",
+    "observedKb": 718
+  },
+  "success": {
+    "marker": "data-itemid=",
+    "minCount": 0,
+    "note": "An empty cart is a correct answer, so minCount is 0 here and the signed-in check carries the weight instead.",
+    "signedOutMarker": "Sign in to your account",
+    "signedOutNote": "Measured 2026-09-16 while deliberately signed out: the cart page returns 200 with zero rows and this CTA, which is indistinguishable from an empty cart on row count alone. Orders redirects to /ap/signin, so it carries this as a second belt."
+  },
+  "fallbackTriggers": [
+    "HTTP status is not 200",
+    "response matches the robot-check predicate (Enter the characters you see below / api-services-support@amazon.com)",
+    "response redirects to /ap/signin, which means the cookie jar is stale",
+    "the success predicate below finds fewer than minCount matches",
+    "the page still offers \"Sign in to your account\", which means the jar is dead even though the status is 200"
+  ],
+  "provides": [
+    {
+      "name": "anti-csrftoken-a2z",
+      "classification": "csrf",
+      "selector": "<meta name=\"anti-csrftoken-a2z\" content=\"...\" id=\"cart-sp-csrf\">",
+      "note": "The page holds 23 occurrences of this header name and most belong to other widgets. Only the cart-sp-csrf one is accepted; a glow-modal token gets 403."
+    },
+    {
+      "name": "rows",
+      "classification": "derived",
+      "selector": "div[data-itemid][data-asin] and its data-* attributes"
+    }
+  ],
+  "timings": {
+    "browserNavMs": 143,
+    "directMs": 1248
+  }
+}

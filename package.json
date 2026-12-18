@@ -1,0 +1,48 @@
+{
+  "name": "okati",
+  "version": "0.1.1",
+  "description": "Act on the web from a CLI, so an agent never has to open a browser.",
+  "homepage": "https://okati.sh",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "type": "module",
+  "bin": {
+    "okati": "okati.mjs"
+  },
+  "files": [
+    "okati.mjs",
+    "direct.mjs",
+    "broker.mjs",
+    "identity.mjs",
+    "index.mjs",
+    "learn.mjs",
+    "extract.mjs",
+    "rescue.mjs",
+    "llm-cli.mjs",
+    "forms.mjs",
+    "report.mjs",
+    "schemas/",
+    "seeds/",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "agents",
+    "cli",
+    "browser",
+    "automation",
+    "mcp-alternative",
+    "web"
+  ],
+  "scripts": {
+    "pretest": "node service/build-bundle.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "bundle": "node service/build-bundle.mjs",
+    "deploy": "node service/build-bundle.mjs && npx wrangler deploy --config service/wrangler.toml"
+  },
+  "dependencies": {
+    "linkedom": "^0.18.13",
+    "playwright-core": "^1.49.0"
+  }
+}

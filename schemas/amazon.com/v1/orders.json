@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "site": "amazon.com",
+  "operation": "orders",
+  "capturedAt": "2026-09-16",
+  "capturedHow": "CDP/Playwright capture of a live signed-in Browserbase Chromium 153 session, then replayed from a Node process on a separate residential IP",
+  "request": {
+    "method": "GET",
+    "origin": "https://www.amazon.com",
+    "path": "/your-orders/orders",
+    "query": [
+      {
+        "name": "timeFilter",
+        "classification": "input",
+        "required": false,
+        "from": "--period"
+      }
+    ],
+    "body": null,
+    "headers": {
+      "required": [
+        "cookie"
+      ],
+      "recommended": [
+        "user-agent",
+        "accept",
+        "accept-language"
+      ],
+      "note": "Measured on 2026-09-16: cart/view.html returned the signed-in page with cookie alone and no user-agent. The recommended set is browser camouflage, not a requirement Amazon enforced."
+    }
+  },
+  "session": {
+    "kind": "cookie",
+    "cookies": [
+      "session-id",
+      "session-id-time",
+      "session-token",
+      "ubid-main",
+      "at-main",
+      "sess-at-main",
+      "x-main",
+      "sst-main",
+      "sso-state-main",
+      "lc-main",
+      "i18n-prefs",
+      "csm-hit",
+      "sid",
+      "skin",
+      "rx",
+      "rxc",
+      "cmc",
+      "aws-waf-token"
+    ],
+    "csrf": null,
+    "note": "The only read that is genuinely login-walled. Signed out it redirects to /ap/signin, which makes it the cheapest live proof that a replayed jar is still authenticated."
+  },
+  "response": {
+    "type": "text/html",
+    "observedKb": 413
+  },
+  "success": {
+    "marker": "your-orders",
+    "minCount": 1,
+    "signedOutMarker": "Sign in to your account",
+    "signedOutNote": "Measured 2026-09-16 while deliberately signed out: the cart page returns 200 with zero rows and this CTA, which is indistinguishable from an empty cart on row count alone. Orders redirects to /ap/signin, so it carries this as a second belt."
+  },
+  "fallbackTriggers": [
+    "HTTP status is not 200",
+    "response matches the robot-check predicate (Enter the characters you see below / api-services-support@amazon.com)",
+    "response redirects to /ap/signin, which means the cookie jar is stale",
+    "the success predicate below finds fewer than minCount matches",
+    "the page still offers \"Sign in to your account\", which means the jar is dead even though the status is 200",
+    "the \"There's a problem displaying your orders right now\" banner is present WITHOUT page-banner--hidden-by-default, which is Amazon's real outage state rather than the copy that ships on every page",
+    "the page counts N orders placed and the extractor yields none, which is a parsing failure and never an empty account"
+  ],
+  "timings": {
+    "browserNavMs": 314,
+    "directMs": 328
+  }
+}

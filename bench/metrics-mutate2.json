@@ -1,0 +1,37 @@
+[
+  {
+    "label": "n1_nav_cart",
+    "name": "navigate_page",
+    "ms": 1870,
+    "bytes": 158,
+    "err": ""
+  },
+  {
+    "label": "n2_snapshot_cart",
+    "name": "take_snapshot",
+    "ms": 58,
+    "bytes": 78194,
+    "err": ""
+  },
+  {
+    "label": "n4_click_delete",
+    "name": "click",
+    "ms": 283,
+    "bytes": 35,
+    "err": ""
+  },
+  {
+    "label": "n5_nav_cart",
+    "name": "navigate_page",
+    "ms": 1676,
+    "bytes": 158,
+    "err": ""
+  },
+  {
+    "label": "n6_snapshot_cart",
+    "name": "take_snapshot",
+    "ms": 63,
+    "bytes": 72536,
+    "err": ""
+  }
+]

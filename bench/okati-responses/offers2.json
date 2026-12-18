@@ -1,0 +1,33 @@
+{
+  "ok": true,
+  "command": "offers",
+  "asin": "B09LCJPZ1P",
+  "count": 2,
+  "cheapest": 9.99,
+  "offers": [
+    {
+      "n": 1,
+      "price": 9.99,
+      "condition": "New",
+      "soldBy": "AnkerDirect",
+      "sellerRating": 5,
+      "sellerRatings": 1169479,
+      "sellerPositive": 98,
+      "shipsFrom": "Amazon.com",
+      "delivery": "Monday, September 21"
+    },
+    {
+      "n": 2,
+      "price": 12.99,
+      "condition": "New",
+      "soldBy": "AnkerDirect",
+      "sellerRating": 5,
+      "sellerRatings": 1169479,
+      "sellerPositive": 98,
+      "shipsFrom": "Amazon.com"
+    }
+  ],
+  "next": [
+    "okati amazon.com product B09LCJPZ1P"
+  ]
+}

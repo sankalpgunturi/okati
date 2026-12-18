@@ -1,0 +1,9 @@
+[
+ {"label":"a1_list_pages","name":"list_pages","args":{}},
+ {"label":"a2_nav_cart","name":"navigate_page","args":{"pageId":1,"url":"https://www.amazon.com/gp/cart/view.html"}},
+ {"label":"a3_snapshot_cart","name":"take_snapshot","args":{"pageId":1}},
+ {"label":"a4_nav_cart_warm","name":"navigate_page","args":{"pageId":1,"url":"https://www.amazon.com/gp/cart/view.html"}},
+ {"label":"a5_snapshot_cart_warm","name":"take_snapshot","args":{"pageId":1}},
+ {"label":"a6_nav_orders","name":"navigate_page","args":{"pageId":1,"url":"https://www.amazon.com/gp/css/order-history"}},
+ {"label":"a7_snapshot_orders","name":"take_snapshot","args":{"pageId":1}}
+]

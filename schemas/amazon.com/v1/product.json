@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "site": "amazon.com",
+  "operation": "product",
+  "capturedAt": "2026-09-16",
+  "capturedHow": "CDP/Playwright capture of a live signed-in Browserbase Chromium 153 session, then replayed from a Node process on a separate residential IP",
+  "request": {
+    "method": "GET",
+    "origin": "https://www.amazon.com",
+    "path": "/dp/{asin}",
+    "pathParams": [
+      {
+        "name": "asin",
+        "classification": "input",
+        "pattern": "^[A-Z0-9]{10}$",
+        "required": true
+      }
+    ],
+    "query": [],
+    "body": null,
+    "headers": {
+      "required": [
+        "cookie"
+      ],
+      "recommended": [
+        "user-agent",
+        "accept",
+        "accept-language"
+      ],
+      "note": "Measured on 2026-09-16: cart/view.html returned the signed-in page with cookie alone and no user-agent. The recommended set is browser camouflage, not a requirement Amazon enforced."
+    }
+  },
+  "session": {
+    "kind": "cookie",
+    "cookies": [
+      "session-id",
+      "session-id-time",
+      "session-token",
+      "ubid-main",
+      "at-main",
+      "sess-at-main",
+      "x-main",
+      "sst-main",
+      "sso-state-main",
+      "lc-main",
+      "i18n-prefs",
+      "csm-hit",
+      "sid",
+      "skin",
+      "rx",
+      "rxc",
+      "cmc",
+      "aws-waf-token"
+    ],
+    "csrf": null,
+    "note": "Public. Measured 2026-09-16 with no cookie header: 200 with the full document/fragment. The jar is used when one exists, for personalised delivery estimates, and is not required."
+  },
+  "response": {
+    "type": "text/html",
+    "observedKb": 2944
+  },
+  "success": {
+    "marker": "productTitle",
+    "minCount": 1
+  },
+  "fallbackTriggers": [
+    "HTTP status is not 200",
+    "response matches the robot-check predicate (Enter the characters you see below / api-services-support@amazon.com)",
+    "response redirects to /ap/signin, which means the cookie jar is stale",
+    "the success predicate below finds fewer than minCount matches",
+    "the page is a variation parent with no buyable offer, so the buy box is absent"
+  ],
+  "timings": {
+    "browserNavMs": 334,
+    "directMs": 2253
+  }
+}

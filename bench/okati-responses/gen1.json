@@ -1,0 +1,117 @@
+{
+  "ok": true,
+  "command": "search",
+  "page": "Amazon.com : anker usb c cable",
+  "count": 15,
+  "results": [
+    {
+      "n": 1,
+      "id": "B09LCJPZ1P",
+      "title": "Anker",
+      "price": "$9.99",
+      "url": "https://www.amazon.com/Anker-Charger-Charging-iPhone-MacBook/dp/B09LCJPZ1P"
+    },
+    {
+      "n": 2,
+      "id": "B088NRLMPV",
+      "title": "Anker",
+      "price": "$9.99",
+      "url": "https://www.amazon.com/Anker-Charging-MacBook-Galaxy-Charger/dp/B088NRLMPV"
+    },
+    {
+      "n": 3,
+      "id": "B0CFZDHRPP",
+      "title": "Anker",
+      "price": "$19.99",
+      "url": "https://www.amazon.com/Anker-Cable-Charging-5Pack-iPhone/dp/B0CFZDHRPP"
+    },
+    {
+      "n": 4,
+      "id": "B0CD22ZPPX",
+      "title": "Anker",
+      "price": "$22.99",
+      "url": "https://www.amazon.com/Anker-Cable-Charging-2-Pack-Black/dp/B0CD22ZPPX"
+    },
+    {
+      "n": 5,
+      "id": "B09LCD851Z",
+      "title": "Anker",
+      "price": "$13.59",
+      "url": "https://www.amazon.com/Anker-Charging-Charge-MacBook-Samsung/dp/B09LCD851Z"
+    },
+    {
+      "n": 6,
+      "id": "B07DC5PPFV",
+      "title": "Anker",
+      "price": "$9.99",
+      "url": "https://www.amazon.com/Anker-2-Pack-Premium-Charging-Samsung/dp/B07DC5PPFV"
+    },
+    {
+      "n": 7,
+      "id": "B09LCMVB3F",
+      "title": "Anker",
+      "price": "$18.99",
+      "url": "https://www.amazon.com/Anker-3-Pack-Charging-MacBook-Samsung/dp/B09LCMVB3F"
+    },
+    {
+      "n": 8,
+      "id": "B0H97JQF8T",
+      "title": "3-in-1 Foldable MagGo AirCool Wireless Charging Station and 240W Upcycled-Braided USB-C to USB-C Cable by Anker",
+      "price": "$184.98",
+      "url": "https://www.amazon.com/Foldable-Wireless-Charging-Upcycled-Braided-Anker/dp/B0H97JQF8T"
+    },
+    {
+      "n": 9,
+      "id": "B0H53Z1CMJ",
+      "title": "10K 35W MagGo Power Bank for Apple Watch with 35W Nano Charger Featuring Retractable USB-C Cable by Anker",
+      "price": "$129.98",
+      "url": "https://www.amazon.com/MagGo-Charger-Featuring-Retractable-Anker/dp/B0H53Z1CMJ"
+    },
+    {
+      "n": 10,
+      "id": "B0H52PL8SZ",
+      "title": "70W 3-Port Nano Charger and 10K 45W Power Bank with Retractable USB-C Cable by Anker",
+      "price": "$99.98",
+      "url": "https://www.amazon.com/3-Port-Charger-Power-Retractable-Anker/dp/B0H52PL8SZ"
+    },
+    {
+      "n": 11,
+      "id": "B0H53ZZ3YY",
+      "title": "10K 35W MagGo Power Bank for Apple Watch paired with 45W Smart Display 180° Foldable Nano Charger by Anker",
+      "price": "$129.98",
+      "url": "https://www.amazon.com/paired-Display-Foldable-Charger-Anker/dp/B0H53ZZ3YY"
+    },
+    {
+      "n": 12,
+      "id": "B0CCRNJ7Y4",
+      "title": "Anker",
+      "price": "$18.99",
+      "url": "https://www.amazon.com/Anker-2-Pack-Charging-MacBook-Galaxy/dp/B0CCRNJ7Y4"
+    },
+    {
+      "n": 13,
+      "id": "B0CZ43567W",
+      "title": "Anker",
+      "price": "$21.99",
+      "url": "https://www.amazon.com/Anker-Flexible-Multi-Color-Braided-Charging/dp/B0CZ43567W"
+    },
+    {
+      "n": 14,
+      "id": "B0D4Z9RPT8",
+      "title": "Anker",
+      "price": "$34.99",
+      "url": "https://www.amazon.com/Anker-Charging-Upcycled-Braided-100-Year-Durability/dp/B0D4Z9RPT8"
+    },
+    {
+      "n": 15,
+      "id": "B0DG2PKSVK",
+      "title": "Anker",
+      "price": "$9.99",
+      "url": "https://www.amazon.com/Anker-Charger-Charging-iPhone-MacBook/dp/B0DG2PKSVK"
+    }
+  ],
+  "next": [
+    "okati amazon.com search anker usb c cable --help   narrow the results",
+    "okati amazon.com cart   view your cart"
+  ]
+}

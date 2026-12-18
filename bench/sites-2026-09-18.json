@@ -1,0 +1,348 @@
+{
+  "at": "2026-09-18T06:55:36.170Z",
+  "sites": [
+    {
+      "domain": "wikipedia.org",
+      "query": "hypertext",
+      "menu": {
+        "ms": 6420,
+        "code": 0,
+        "verbs": [
+          "search <query>"
+        ],
+        "hasSearch": true
+      },
+      "first": {
+        "ok": true,
+        "ms": 3946,
+        "via": "browser",
+        "kind": "page",
+        "count": 10,
+        "first": "Hypertext",
+        "learned": {
+          "replayNextTime": true,
+          "overlap": 1,
+          "replayMs": 555
+        },
+        "fellBackTo": null,
+        "error": null
+      },
+      "second": {
+        "ok": true,
+        "ms": 697,
+        "via": "replay",
+        "kind": "page",
+        "count": 10,
+        "first": "Hypertext",
+        "learned": null,
+        "fellBackTo": null,
+        "error": null
+      }
+    },
+    {
+      "domain": "ebay.com",
+      "query": "fender stratocaster",
+      "menu": {
+        "ms": 25571,
+        "code": 0,
+        "verbs": [
+          "orders",
+          "wishlist",
+          "account",
+          "deals",
+          "search <query>"
+        ],
+        "hasSearch": true
+      },
+      "first": {
+        "ok": true,
+        "ms": 20327,
+        "via": "browser",
+        "kind": "list",
+        "count": 15,
+        "first": "Shop on eBay",
+        "learned": {
+          "replayNextTime": false,
+          "why": "no_rows"
+        },
+        "fellBackTo": null,
+        "error": null
+      },
+      "second": {
+        "ok": true,
+        "ms": 20223,
+        "via": "browser",
+        "kind": "list",
+        "count": 15,
+        "first": "Shop on eBay",
+        "learned": {
+          "replayNextTime": false,
+          "why": "no_rows"
+        },
+        "fellBackTo": null,
+        "error": null
+      }
+    },
+    {
+      "domain": "etsy.com",
+      "query": "ceramic mug",
+      "menu": {
+        "ms": 26465,
+        "code": 0,
+        "verbs": [
+          "cart",
+          "wishlist",
+          "search <query>",
+          "cart add <n>"
+        ],
+        "hasSearch": true
+      },
+      "first": {
+        "ok": true,
+        "ms": 21901,
+        "via": "browser",
+        "kind": "list",
+        "count": 15,
+        "first": "Handmade Ceramic Mug - Large Size",
+        "learned": {
+          "replayNextTime": false,
+          "why": "bot_check"
+        },
+        "fellBackTo": null,
+        "error": null
+      },
+      "second": {
+        "ok": true,
+        "ms": 20917,
+        "via": "browser",
+        "kind": "list",
+        "count": 15,
+        "first": "Handmade Ceramic Mug - Large Size",
+        "learned": {
+          "replayNextTime": false,
+          "why": "bot_check"
+        },
+        "fellBackTo": null,
+        "error": null
+      }
+    },
+    {
+      "domain": "apple.com",
+      "query": "macbook",
+      "menu": {
+        "ms": 6034,
+        "code": 0,
+        "verbs": [
+          "orders"
+        ],
+        "hasSearch": false
+      },
+      "first": null,
+      "second": null
+    },
+    {
+      "domain": "alibaba.com",
+      "query": "usb hub",
+      "menu": {
+        "ms": 16976,
+        "code": 0,
+        "verbs": [],
+        "hasSearch": false
+      },
+      "first": null,
+      "second": null
+    },
+    {
+      "domain": "united.com",
+      "query": "flights",
+      "menu": {
+        "ms": 27330,
+        "code": 0,
+        "verbs": [
+          "us <query>"
+        ],
+        "hasSearch": true
+      },
+      "first": {
+        "ok": true,
+        "ms": 17977,
+        "via": "browser",
+        "kind": "list",
+        "count": 2,
+        "first": "U.S. military and government travel",
+        "learned": null,
+        "fellBackTo": null,
+        "error": null
+      },
+      "second": {
+        "ok": true,
+        "ms": 17713,
+        "via": "browser",
+        "kind": "list",
+        "count": 2,
+        "first": "U.S. military and government travel",
+        "learned": null,
+        "fellBackTo": null,
+        "error": null
+      }
+    },
+    {
+      "domain": "target.com",
+      "query": "running shoes",
+      "menu": {
+        "ms": 8486,
+        "code": 0,
+        "verbs": [
+          "cart",
+          "account",
+          "search <query>",
+          "cart add <n>"
+        ],
+        "hasSearch": true
+      },
+      "first": {
+        "ok": true,
+        "ms": 19238,
+        "via": "browser",
+        "kind": "list",
+        "count": 15,
+        "first": "Keds™ Women's Champion Originals Lace Up Sneakers",
+        "learned": {
+          "replayNextTime": false,
+          "why": "rows_differ"
+        },
+        "fellBackTo": null,
+        "error": null
+      },
+      "second": {
+        "ok": true,
+        "ms": 18412,
+        "via": "browser",
+        "kind": "list",
+        "count": 15,
+        "first": "Keds™ Women's Champion Originals Lace Up Sneakers",
+        "learned": {
+          "replayNextTime": false,
+          "why": "rows_differ"
+        },
+        "fellBackTo": null,
+        "error": null
+      }
+    },
+    {
+      "domain": "bestbuy.com",
+      "query": "usb c hub",
+      "menu": {
+        "ms": 28205,
+        "code": 0,
+        "verbs": [
+          "cart",
+          "cart add <n> add result n from your last search"
+        ],
+        "hasSearch": false
+      },
+      "first": null,
+      "second": null
+    },
+    {
+      "domain": "walmart.com",
+      "query": "coffee maker",
+      "menu": {
+        "ms": 12684,
+        "code": 0,
+        "verbs": [
+          "orders",
+          "login <email>",
+          "account",
+          "deals",
+          "search <query>",
+          "login code <code> send a one-time code to a parked sign-in",
+          "logout"
+        ],
+        "hasSearch": true
+      },
+      "first": {
+        "ok": false,
+        "ms": 16720,
+        "via": "browser",
+        "count": 0,
+        "first": null,
+        "learned": null,
+        "fellBackTo": null,
+        "error": null
+      },
+      "second": null
+    },
+    {
+      "domain": "github.com",
+      "query": "playwright",
+      "menu": {
+        "ms": 8516,
+        "code": 0,
+        "verbs": [
+          "login <email>",
+          "signup <query>",
+          "login status",
+          "logout"
+        ],
+        "hasSearch": false
+      },
+      "first": null,
+      "second": null
+    },
+    {
+      "domain": "npmjs.com",
+      "query": "linkedom",
+      "menu": {
+        "ms": 6807,
+        "code": 0,
+        "verbs": [
+          "login <email>",
+          "register",
+          "search <query>",
+          "login code <code> send a one-time code to a parked sign-in",
+          "logout"
+        ],
+        "hasSearch": true
+      },
+      "first": {
+        "ok": true,
+        "ms": 3772,
+        "via": "browser",
+        "kind": "list",
+        "count": 5,
+        "first": "@plurnk/plurnk-mimetypes-text-html",
+        "learned": {
+          "replayNextTime": true,
+          "overlap": 1,
+          "replayMs": 178
+        },
+        "fellBackTo": null,
+        "error": null
+      },
+      "second": {
+        "ok": true,
+        "ms": 1051,
+        "via": "replay",
+        "kind": "list",
+        "count": 5,
+        "first": "@plurnk/plurnk-mimetypes-text-html",
+        "learned": null,
+        "fellBackTo": null,
+        "error": null
+      }
+    },
+    {
+      "domain": "stackoverflow.com",
+      "query": "async iterator",
+      "menu": {
+        "ms": 5852,
+        "code": 0,
+        "verbs": [],
+        "hasSearch": false
+      },
+      "first": null,
+      "second": null
+    }
+  ]
+}

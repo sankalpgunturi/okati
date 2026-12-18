@@ -1,0 +1,32 @@
+name = "okati-api"
+main = "worker.mjs"
+compatibility_date = "2026-01-01"
+workers_dev = true
+
+# okati.sh is a Cloudflare custom domain on this Worker: DNS and the
+# certificate are managed by the binding, nothing is configured by hand.
+routes = [
+  { pattern = "okati.sh", custom_domain = true }
+]
+
+# Secrets, set once and never committed:
+#   wrangler secret put BROWSERBASE_API_KEY    --config service/wrangler.toml
+#   wrangler secret put BROWSERBASE_PROJECT_ID --config service/wrangler.toml
+#   wrangler secret put OKATI_ADMIN_KEY        --config service/wrangler.toml
+
+[[kv_namespaces]]
+binding = "OKATI"
+id = "8ecc266796f84441aedff9329a9e5dda"
+
+[[durable_objects.bindings]]
+name = "COUNTERS"
+class_name = "CountersObject"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["CountersObject"]
+
+[[d1_databases]]
+binding = "okati_index"
+database_name = "okati-index"
+database_id = "11ee2ca3-1afd-4789-bebc-5c9357280b7c"

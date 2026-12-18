@@ -1,0 +1,65 @@
+[
+  {
+    "label": "w1_new_page_search",
+    "name": "new_page",
+    "ms": 2511,
+    "bytes": 115,
+    "err": ""
+  },
+  {
+    "label": "w2_snapshot_search_cold",
+    "name": "take_snapshot",
+    "ms": 98,
+    "bytes": 211793,
+    "err": ""
+  },
+  {
+    "label": "w3_nav_search_again",
+    "name": "navigate_page",
+    "ms": 1681,
+    "bytes": 187,
+    "err": ""
+  },
+  {
+    "label": "w4_snapshot_search_warm",
+    "name": "take_snapshot",
+    "ms": 105,
+    "bytes": 206702,
+    "err": ""
+  },
+  {
+    "label": "w5_eval_search",
+    "name": "evaluate_script",
+    "ms": 490,
+    "bytes": 866,
+    "err": ""
+  },
+  {
+    "label": "w6_nav_product",
+    "name": "navigate_page",
+    "ms": 2854,
+    "bytes": 196,
+    "err": ""
+  },
+  {
+    "label": "w7_snapshot_product_warm",
+    "name": "take_snapshot",
+    "ms": 98,
+    "bytes": 240372,
+    "err": ""
+  },
+  {
+    "label": "w8_eval_product",
+    "name": "evaluate_script",
+    "ms": 303,
+    "bytes": 2019,
+    "err": ""
+  },
+  {
+    "label": "w9_screenshot",
+    "name": "take_screenshot",
+    "ms": 89,
+    "bytes": 66,
+    "err": ""
+  }
+]

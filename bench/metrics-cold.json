@@ -1,0 +1,44 @@
+[
+  {
+    "label": "c1_new_page_search",
+    "name": "new_page",
+    "ms": 2717,
+    "bytes": 115,
+    "err": ""
+  },
+  {
+    "label": "c2_snapshot_search",
+    "name": "take_snapshot",
+    "ms": 128,
+    "bytes": 221055,
+    "err": ""
+  },
+  {
+    "label": "c3_nav_product",
+    "name": "navigate_page",
+    "ms": 3249,
+    "bytes": 196,
+    "err": ""
+  },
+  {
+    "label": "c4_snapshot_product",
+    "name": "take_snapshot",
+    "ms": 104,
+    "bytes": 238341,
+    "err": ""
+  },
+  {
+    "label": "c5_nav_offers",
+    "name": "navigate_page",
+    "ms": 2909,
+    "bytes": 234,
+    "err": ""
+  },
+  {
+    "label": "c6_snapshot_offers",
+    "name": "take_snapshot",
+    "ms": 45,
+    "bytes": 3349,
+    "err": ""
+  }
+]

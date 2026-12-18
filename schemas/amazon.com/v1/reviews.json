@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "site": "amazon.com",
+  "operation": "reviews",
+  "capturedAt": "2026-09-16",
+  "capturedHow": "CDP/Playwright capture of a live signed-in Browserbase Chromium 153 session, then replayed from a Node process on a separate residential IP",
+  "request": {
+    "method": "GET",
+    "origin": "https://www.amazon.com",
+    "path": "/product-reviews/{asin}",
+    "pathParams": [
+      {
+        "name": "asin",
+        "classification": "input",
+        "pattern": "^[A-Z0-9]{10}$",
+        "required": true
+      }
+    ],
+    "query": [
+      {
+        "name": "filterByStar",
+        "classification": "input",
+        "required": false,
+        "from": "--stars"
+      },
+      {
+        "name": "sortBy",
+        "classification": "input",
+        "required": false,
+        "from": "--sort=recent"
+      }
+    ],
+    "body": null,
+    "headers": {
+      "required": [
+        "cookie"
+      ],
+      "recommended": [
+        "user-agent",
+        "accept",
+        "accept-language"
+      ],
+      "note": "Measured on 2026-09-16: cart/view.html returned the signed-in page with cookie alone and no user-agent. The recommended set is browser camouflage, not a requirement Amazon enforced."
+    }
+  },
+  "session": {
+    "kind": "cookie",
+    "cookies": [
+      "session-id",
+      "session-id-time",
+      "session-token",
+      "ubid-main",
+      "at-main",
+      "sess-at-main",
+      "x-main",
+      "sst-main",
+      "sso-state-main",
+      "lc-main",
+      "i18n-prefs",
+      "csm-hit",
+      "sid",
+      "skin",
+      "rx",
+      "rxc",
+      "cmc",
+      "aws-waf-token"
+    ],
+    "csrf": null,
+    "note": "Public WITH a cookie jar. Measured 2026-09-16 with no cookie header at all: 200, redirected to /ax/claim, 230 KB, zero reviews. So reviews is attempted anonymously and falls back on the interstitial rather than pretending the product has no reviews."
+  },
+  "response": {
+    "type": "text/html",
+    "observedKb": 582
+  },
+  "success": {
+    "marker": "data-hook=\"review\"",
+    "minCount": 1,
+    "observedCount": 8
+  },
+  "fallbackTriggers": [
+    "HTTP status is not 200",
+    "response matches the robot-check predicate (Enter the characters you see below / api-services-support@amazon.com)",
+    "response redirects to /ap/signin, which means the cookie jar is stale",
+    "the success predicate below finds fewer than minCount matches",
+    "the ASIN has no reviews at all, which is a real answer rather than a failure",
+    "the response lands on /ax/claim or /errors/validateCaptcha, which is Amazon refusing an anonymous read rather than a parse failure"
+  ],
+  "timings": {
+    "browserNavMs": 505,
+    "directMs": 393,
+    "directMsAuthenticated2026_09_16": 522
+  }
+}

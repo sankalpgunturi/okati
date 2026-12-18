@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "site": "amazon.com",
+  "operation": "search",
+  "capturedAt": "2026-09-16",
+  "capturedHow": "CDP/Playwright capture of a live signed-in Browserbase Chromium 153 session, then replayed from a Node process on a separate residential IP",
+  "request": {
+    "method": "GET",
+    "origin": "https://www.amazon.com",
+    "path": "/s",
+    "query": [
+      {
+        "name": "k",
+        "classification": "input",
+        "required": true,
+        "from": "the search query argument"
+      },
+      {
+        "name": "s",
+        "classification": "input",
+        "required": false,
+        "from": "--sort, one of okati SORTS"
+      },
+      {
+        "name": "rh",
+        "classification": "input",
+        "required": false,
+        "from": "--prime/--min/--max, Amazon refinement syntax"
+      }
+    ],
+    "body": null,
+    "headers": {
+      "required": [
+        "cookie"
+      ],
+      "recommended": [
+        "user-agent",
+        "accept",
+        "accept-language"
+      ],
+      "note": "Measured on 2026-09-16: cart/view.html returned the signed-in page with cookie alone and no user-agent. The recommended set is browser camouflage, not a requirement Amazon enforced."
+    }
+  },
+  "session": {
+    "kind": "cookie",
+    "cookies": [
+      "session-id",
+      "session-id-time",
+      "session-token",
+      "ubid-main",
+      "at-main",
+      "sess-at-main",
+      "x-main",
+      "sst-main",
+      "sso-state-main",
+      "lc-main",
+      "i18n-prefs",
+      "csm-hit",
+      "sid",
+      "skin",
+      "rx",
+      "rxc",
+      "cmc",
+      "aws-waf-token"
+    ],
+    "csrf": null,
+    "note": "Search works signed out too, but the signed-in jar gets the customer-specific delivery promises okati parses."
+  },
+  "response": {
+    "type": "text/html",
+    "observedKb": 2494,
+    "titleExtraction": "Within [data-cy=title-recipe], combine the optional h2.s-line-clamp-1 brand with the linked h2.a-text-normal product title. The first h2 alone is only the brand on the current layout; later h2 badges are not titles."
+  },
+  "success": {
+    "marker": "data-component-type=\"s-search-result\"",
+    "minCount": 1,
+    "observedCount": 58
+  },
+  "fallbackTriggers": [
+    "HTTP status is not 200",
+    "response matches the robot-check predicate (Enter the characters you see below / api-services-support@amazon.com)",
+    "response redirects to /ap/signin, which means the cookie jar is stale",
+    "the success predicate below finds fewer than minCount matches"
+  ],
+  "timings": {
+    "browserNavMs": 150,
+    "directMs": 1366,
+    "browserCommandMs": 7900
+  }
+}

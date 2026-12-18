@@ -1,0 +1,4110 @@
+[
+  {
+    "domain": "youtube.com",
+    "query": "best",
+    "menuMs": 11639,
+    "first": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 4,
+      "learned": false,
+      "why": "no_rows",
+      "ms": 10705
+    },
+    "second": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 4,
+      "learned": false,
+      "why": "no_rows",
+      "ms": 9052
+    }
+  },
+  {
+    "domain": "apple.com",
+    "query": "guide",
+    "menuMs": 992,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 208
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "whatsapp.com",
+    "query": "review",
+    "menuMs": 22778,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 347
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "linkedin.com",
+    "query": "how to",
+    "menuMs": 17075,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 317
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "microsoft.com",
+    "query": "2024",
+    "menuMs": 44279,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 3664
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "wordpress.org",
+    "query": "best",
+    "menuMs": 15647,
+    "first": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 10,
+      "learned": false,
+      "why": "no_rows",
+      "ms": 18874
+    },
+    "second": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 10,
+      "learned": false,
+      "why": "session_fetch_failed",
+      "ms": 8587
+    }
+  },
+  {
+    "domain": "x.com",
+    "query": "guide",
+    "menuMs": 30370,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 12325
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "en.wikipedia.org",
+    "query": "review",
+    "menuMs": 10182,
+    "first": {
+      "ok": true,
+      "via": "browser",
+      "kind": "page",
+      "count": 10,
+      "learned": true,
+      "why": null,
+      "ms": 3851
+    },
+    "second": {
+      "ok": true,
+      "via": "replay",
+      "kind": "page",
+      "count": 10,
+      "learned": null,
+      "why": null,
+      "ms": 606
+    }
+  },
+  {
+    "domain": "mozilla.org",
+    "query": "how to",
+    "menuMs": 9562,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 320
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "tiktok.com",
+    "query": "2024",
+    "menuMs": 23489,
+    "first": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 5194
+    },
+    "second": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 4687
+    }
+  },
+  {
+    "domain": "adobe.com",
+    "query": "best",
+    "menuMs": 26449,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 323
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "weebly.com",
+    "query": "guide",
+    "menuMs": 12608,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 323
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "github.com",
+    "query": "review",
+    "menuMs": 462,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 215
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "facebook.com",
+    "query": "how to",
+    "menuMs": 11590,
+    "first": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 1,
+      "learned": null,
+      "why": null,
+      "ms": 2685
+    },
+    "second": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 1,
+      "learned": null,
+      "why": null,
+      "ms": 2469
+    }
+  },
+  {
+    "domain": "vk.com",
+    "query": "2024",
+    "menuMs": 25473,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 338
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "istockphoto.com",
+    "query": "best",
+    "menuMs": 14288,
+    "first": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 14,
+      "learned": false,
+      "why": "status_404",
+      "ms": 4622
+    },
+    "second": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 14,
+      "learned": false,
+      "why": "status_404",
+      "ms": 3550
+    }
+  },
+  {
+    "domain": "cnn.com",
+    "query": "guide",
+    "menuMs": 26256,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 8636
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "vimeo.com",
+    "query": "review",
+    "menuMs": 13952,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 420
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "medium.com",
+    "query": "how to",
+    "menuMs": 12806,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 332
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "dailymotion.com",
+    "query": "2024",
+    "menuMs": 13984,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 392
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "slideshare.net",
+    "query": "best",
+    "menuMs": 12324,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 10688
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "opera.com",
+    "query": "guide",
+    "menuMs": 7256,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 12020
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "msn.com",
+    "query": "review",
+    "menuMs": 6216,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 11706
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "nytimes.com",
+    "query": "how to",
+    "menuMs": 496,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 6240
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "ok.ru",
+    "query": "2024",
+    "menuMs": 4106,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 13371
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "uol.com.br",
+    "query": "best",
+    "menuMs": 2187,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 12802
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "forbes.com",
+    "query": "guide",
+    "menuMs": 14271,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 614
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "nih.gov",
+    "query": "review",
+    "menuMs": 12033,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 536
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "bbc.co.uk",
+    "query": "how to",
+    "menuMs": 11353,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 560
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "amazon.com",
+    "query": "2024",
+    "menuMs": 861,
+    "first": {
+      "ok": true,
+      "via": "replay",
+      "count": 15,
+      "learned": null,
+      "why": null,
+      "ms": 1855
+    },
+    "second": {
+      "ok": true,
+      "via": "replay",
+      "count": 15,
+      "learned": null,
+      "why": null,
+      "ms": 1579
+    }
+  },
+  {
+    "domain": "live.com",
+    "query": "best",
+    "menuMs": 6972,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 525
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "imdb.com",
+    "query": "guide",
+    "menuMs": 474,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 643
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "shopify.com",
+    "query": "review",
+    "menuMs": 1261,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 660
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "dropbox.com",
+    "query": "how to",
+    "menuMs": 1086,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 554
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "globo.com",
+    "query": "2024",
+    "menuMs": 1173,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 630
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "paypal.com",
+    "query": "best",
+    "menuMs": 1233,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 616
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "who.int",
+    "query": "guide",
+    "menuMs": 1164,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 547
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "archive.org",
+    "query": "review",
+    "menuMs": 485,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 231
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "usatoday.com",
+    "query": "how to",
+    "menuMs": 1252,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 534
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "aliexpress.com",
+    "query": "2024",
+    "menuMs": 1175,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 647
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "issuu.com",
+    "query": "best",
+    "menuMs": 1101,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 676
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "businessinsider.com",
+    "query": "guide",
+    "menuMs": 1217,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 689
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "theguardian.com",
+    "query": "review",
+    "menuMs": 588,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 723
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "scribd.com",
+    "query": "how to",
+    "menuMs": 1248,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 649
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "office.com",
+    "query": "2024",
+    "menuMs": 1193,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 657
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "twitch.tv",
+    "query": "best",
+    "menuMs": 1301,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 603
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "dailymail.com",
+    "query": "guide",
+    "menuMs": 1188,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 644
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "bbc.com",
+    "query": "review",
+    "menuMs": 501,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 377
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "independent.co.uk",
+    "query": "how to",
+    "menuMs": 1125,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 617
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "wix.com",
+    "query": "2024",
+    "menuMs": 1149,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 526
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "bloomberg.com",
+    "query": "best",
+    "menuMs": 1231,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 561
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "wiley.com",
+    "query": "guide",
+    "menuMs": 1228,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 524
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "indiatimes.com",
+    "query": "review",
+    "menuMs": 1313,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 690
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "elpais.com",
+    "query": "how to",
+    "menuMs": 1245,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 635
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "spotify.com",
+    "query": "2024",
+    "menuMs": 1170,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 620
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "huffpost.com",
+    "query": "best",
+    "menuMs": 1200,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 586
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "oracle.com",
+    "query": "guide",
+    "menuMs": 1290,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 522
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "time.com",
+    "query": "review",
+    "menuMs": 1097,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 589
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "reuters.com",
+    "query": "how to",
+    "menuMs": 1169,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 524
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "booking.com",
+    "query": "2024",
+    "menuMs": 259,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 225
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "nasa.gov",
+    "query": "best",
+    "menuMs": 1399,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 500
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "nature.com",
+    "query": "guide",
+    "menuMs": 1230,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 552
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "yandex.com",
+    "query": "review",
+    "menuMs": 1212,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 578
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "discord.com",
+    "query": "how to",
+    "menuMs": 1177,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 515
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "huawei.com",
+    "query": "2024",
+    "menuMs": 1204,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 538
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "mediafire.com",
+    "query": "best",
+    "menuMs": 1416,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 692
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "pixabay.com",
+    "query": "guide",
+    "menuMs": 1190,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 797
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "pinterest.com",
+    "query": "review",
+    "menuMs": 1127,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 822
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "washingtonpost.com",
+    "query": "how to",
+    "menuMs": 1214,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 712
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "mail.ru",
+    "query": "2024",
+    "menuMs": 1198,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 707
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "cdc.gov",
+    "query": "best",
+    "menuMs": 1149,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 686
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "thesun.co.uk",
+    "query": "guide",
+    "menuMs": 1218,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 564
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "ft.com",
+    "query": "review",
+    "menuMs": 1168,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 574
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "wsj.com",
+    "query": "how to",
+    "menuMs": 1385,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 489
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "un.org",
+    "query": "2024",
+    "menuMs": 1311,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 516
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "amazon.co.jp",
+    "query": "best",
+    "menuMs": 1375,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 550
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "instagram.com",
+    "query": "guide",
+    "menuMs": 1332,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 478
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "webmd.com",
+    "query": "review",
+    "menuMs": 1284,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 647
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "researchgate.net",
+    "query": "how to",
+    "menuMs": 1196,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 731
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "fandom.com",
+    "query": "2024",
+    "menuMs": 1267,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 656
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "lemonde.fr",
+    "query": "best",
+    "menuMs": 1188,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 608
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "redbull.com",
+    "query": "guide",
+    "menuMs": 1427,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 620
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "vistaprint.com",
+    "query": "review",
+    "menuMs": 1362,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 687
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "sapo.pt",
+    "query": "how to",
+    "menuMs": 1348,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 647
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "ted.com",
+    "query": "2024",
+    "menuMs": 1100,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 621
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "marca.com",
+    "query": "best",
+    "menuMs": 1253,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 719
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "samsung.com",
+    "query": "guide",
+    "menuMs": 488,
+    "first": {
+      "ok": true,
+      "via": "replay",
+      "kind": "list",
+      "count": 3,
+      "learned": null,
+      "why": null,
+      "ms": 988
+    },
+    "second": {
+      "ok": true,
+      "via": "replay",
+      "kind": "list",
+      "count": 3,
+      "learned": null,
+      "why": null,
+      "ms": 655
+    }
+  },
+  {
+    "domain": "playstation.com",
+    "query": "review",
+    "menuMs": 1222,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 583
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "elmundo.es",
+    "query": "how to",
+    "menuMs": 1193,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 654
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "shutterstock.com",
+    "query": "2024",
+    "menuMs": 1289,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 647
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "nypost.com",
+    "query": "best",
+    "menuMs": 1205,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 575
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "abc.es",
+    "query": "guide",
+    "menuMs": 1348,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 553
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "canva.com",
+    "query": "review",
+    "menuMs": 1433,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 556
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "weibo.com",
+    "query": "how to",
+    "menuMs": 1302,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 640
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "firefox.com",
+    "query": "2024",
+    "menuMs": 1291,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 640
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "gizmodo.com",
+    "query": "best",
+    "menuMs": 1271,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 641
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "gofundme.com",
+    "query": "guide",
+    "menuMs": 1211,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 595
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "cornell.edu",
+    "query": "review",
+    "menuMs": 1199,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 719
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "quora.com",
+    "query": "how to",
+    "menuMs": 1192,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 713
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "unsplash.com",
+    "query": "2024",
+    "menuMs": 1222,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 606
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "detik.com",
+    "query": "best",
+    "menuMs": 1103,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 629
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "metro.co.uk",
+    "query": "guide",
+    "menuMs": 1189,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 626
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "pbs.org",
+    "query": "review",
+    "menuMs": 1188,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 656
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "springer.com",
+    "query": "how to",
+    "menuMs": 1428,
+    "first": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 8,
+      "learned": true,
+      "why": null,
+      "ms": 29277
+    },
+    "second": {
+      "ok": true,
+      "via": "replay",
+      "kind": "list",
+      "count": 8,
+      "learned": null,
+      "why": null,
+      "ms": 3258
+    }
+  },
+  {
+    "domain": "20minutos.es",
+    "query": "2024",
+    "menuMs": 1313,
+    "first": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 15,
+      "learned": true,
+      "why": null,
+      "ms": 14528
+    },
+    "second": {
+      "ok": true,
+      "via": "replay",
+      "kind": "list",
+      "count": 15,
+      "learned": null,
+      "why": null,
+      "ms": 415
+    }
+  },
+  {
+    "domain": "pexels.com",
+    "query": "best",
+    "menuMs": 1433,
+    "first": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 1,
+      "learned": null,
+      "why": null,
+      "ms": 18672
+    },
+    "second": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 1,
+      "learned": null,
+      "why": null,
+      "ms": 4763
+    }
+  },
+  {
+    "domain": "ouest-france.fr",
+    "query": "guide",
+    "menuMs": 1429,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 13946
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "dw.com",
+    "query": "review",
+    "menuMs": 1309,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 17532
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "cambridge.org",
+    "query": "how to",
+    "menuMs": 1190,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 11658
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "taringa.net",
+    "query": "2024",
+    "menuMs": 8837,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 413
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "ikea.com",
+    "query": "best",
+    "menuMs": 275,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 236
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "instructables.com",
+    "query": "guide",
+    "menuMs": 12541,
+    "first": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 15,
+      "learned": false,
+      "why": "bot_check",
+      "ms": 3598
+    },
+    "second": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 15,
+      "learned": false,
+      "why": "bot_check",
+      "ms": 3030
+    }
+  },
+  {
+    "domain": "qq.com",
+    "query": "review",
+    "menuMs": 35747,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 309
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "steampowered.com",
+    "query": "how to",
+    "menuMs": 22333,
+    "first": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 1,
+      "learned": null,
+      "why": null,
+      "ms": 4906
+    },
+    "second": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 1,
+      "learned": null,
+      "why": null,
+      "ms": 2607
+    }
+  },
+  {
+    "domain": "latimes.com",
+    "query": "2024",
+    "menuMs": 15265,
+    "first": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 10,
+      "learned": true,
+      "why": null,
+      "ms": 5347
+    },
+    "second": {
+      "ok": true,
+      "via": "replay",
+      "kind": "list",
+      "count": 15,
+      "learned": null,
+      "why": null,
+      "ms": 495
+    }
+  },
+  {
+    "domain": "leparisien.fr",
+    "query": "best",
+    "menuMs": 27759,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 309
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "statista.com",
+    "query": "guide",
+    "menuMs": 11154,
+    "first": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 15,
+      "learned": true,
+      "why": null,
+      "ms": 7252
+    },
+    "second": {
+      "ok": true,
+      "via": "replay",
+      "kind": "list",
+      "count": 15,
+      "learned": null,
+      "why": null,
+      "ms": 1494
+    }
+  },
+  {
+    "domain": "ameblo.jp",
+    "query": "review",
+    "menuMs": 23735,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 9463
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "soundcloud.com",
+    "query": "how to",
+    "menuMs": 543,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 20221
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "rtve.es",
+    "query": "2024",
+    "menuMs": 14757,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 324
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "rakuten.co.jp",
+    "query": "best",
+    "menuMs": 16769,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 9843
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "cnet.com",
+    "query": "guide",
+    "menuMs": 15182,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 10767
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "economist.com",
+    "query": "review",
+    "menuMs": 8826,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 3147
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "nintendo.com",
+    "query": "how to",
+    "menuMs": 8795,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 12460
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "mashable.com",
+    "query": "2024",
+    "menuMs": 6080,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 9602
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "kompas.com",
+    "query": "best",
+    "menuMs": 5348,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 11701
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "newsweek.com",
+    "query": "guide",
+    "menuMs": 16166,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 661
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "plos.org",
+    "query": "review",
+    "menuMs": 14377,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 524
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "goodreads.com",
+    "query": "how to",
+    "menuMs": 546,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 12700
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "hubspot.com",
+    "query": "2024",
+    "menuMs": 11074,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 493
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "theatlantic.com",
+    "query": "best",
+    "menuMs": 9148,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 510
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "nydailynews.com",
+    "query": "guide",
+    "menuMs": 9881,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 489
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "kickstarter.com",
+    "query": "review",
+    "menuMs": 1080,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 481
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "rt.com",
+    "query": "how to",
+    "menuMs": 1188,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 534
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "naver.com",
+    "query": "2024",
+    "menuMs": 1205,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 541
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "npr.org",
+    "query": "best",
+    "menuMs": 1140,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 578
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "ibm.com",
+    "query": "guide",
+    "menuMs": 1195,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 594
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "clarin.com",
+    "query": "review",
+    "menuMs": 1284,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 598
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "spiegel.de",
+    "query": "how to",
+    "menuMs": 1163,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 616
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "cnbc.com",
+    "query": "2024",
+    "menuMs": 1172,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 565
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "nationalgeographic.com",
+    "query": "best",
+    "menuMs": 1169,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 704
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "wired.com",
+    "query": "guide",
+    "menuMs": 1305,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 551
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "sciencedaily.com",
+    "query": "review",
+    "menuMs": 1238,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 537
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "android.com",
+    "query": "how to",
+    "menuMs": 1207,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 580
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "yahoo.co.jp",
+    "query": "2024",
+    "menuMs": 1294,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 579
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "britannica.com",
+    "query": "best",
+    "menuMs": 1104,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 626
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "buzzfeed.com",
+    "query": "guide",
+    "menuMs": 1177,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 580
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "nhk.or.jp",
+    "query": "review",
+    "menuMs": 1133,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 593
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "techcrunch.com",
+    "query": "how to",
+    "menuMs": 1176,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 559
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "ebay.com",
+    "query": "2024",
+    "menuMs": 567,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 770
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "zoom.us",
+    "query": "best",
+    "menuMs": 1314,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 645
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "tripadvisor.com",
+    "query": "guide",
+    "menuMs": 570,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 720
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "express.co.uk",
+    "query": "review",
+    "menuMs": 1180,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 641
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "nbcnews.com",
+    "query": "how to",
+    "menuMs": 1200,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 600
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "cbc.ca",
+    "query": "2024",
+    "menuMs": 1242,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 564
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "bing.com",
+    "query": "best",
+    "menuMs": 538,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 786
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "oup.com",
+    "query": "guide",
+    "menuMs": 1251,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 575
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "standard.co.uk",
+    "query": "review",
+    "menuMs": 1249,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 877
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "change.org",
+    "query": "how to",
+    "menuMs": 1178,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 746
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "tmz.com",
+    "query": "2024",
+    "menuMs": 1156,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 776
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "mit.edu",
+    "query": "best",
+    "menuMs": 1127,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 723
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "sciencedirect.com",
+    "query": "guide",
+    "menuMs": 1112,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 659
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "calameo.com",
+    "query": "review",
+    "menuMs": 1083,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 699
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "bandcamp.com",
+    "query": "how to",
+    "menuMs": 624,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 506
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "walmart.com",
+    "query": "2024",
+    "menuMs": 590,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 821
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "ign.com",
+    "query": "best",
+    "menuMs": 1549,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 673
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "abc.net.au",
+    "query": "guide",
+    "menuMs": 1424,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 635
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "engadget.com",
+    "query": "review",
+    "menuMs": 1485,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 672
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "hollywoodreporter.com",
+    "query": "how to",
+    "menuMs": 1215,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 729
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "euronews.com",
+    "query": "2024",
+    "menuMs": 1150,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 625
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "trustpilot.com",
+    "query": "best",
+    "menuMs": 1167,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 736
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "surveymonkey.com",
+    "query": "guide",
+    "menuMs": 1222,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 764
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "cbsnews.com",
+    "query": "review",
+    "menuMs": 1103,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 671
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "academia.edu",
+    "query": "how to",
+    "menuMs": 1222,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 695
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "unesco.org",
+    "query": "2024",
+    "menuMs": 1221,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 718
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "loc.gov",
+    "query": "best",
+    "menuMs": 1111,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 699
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "php.net",
+    "query": "guide",
+    "menuMs": 1083,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 700
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "yelp.com",
+    "query": "review",
+    "menuMs": 647,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 820
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "foxnews.com",
+    "query": "how to",
+    "menuMs": 1276,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 511
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "harvard.edu",
+    "query": "2024",
+    "menuMs": 1558,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 690
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "netflix.com",
+    "query": "best",
+    "menuMs": 1251,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 656
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "stanford.edu",
+    "query": "guide",
+    "menuMs": 1293,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 585
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "wikihow.com",
+    "query": "review",
+    "menuMs": 647,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 841
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "eventbrite.com",
+    "query": "how to",
+    "menuMs": 1235,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 618
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "theverge.com",
+    "query": "2024",
+    "menuMs": 1415,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 724
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "disney.com",
+    "query": "best",
+    "menuMs": 1315,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 726
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "welt.de",
+    "query": "guide",
+    "menuMs": 1258,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 745
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "variety.com",
+    "query": "review",
+    "menuMs": 1317,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 752
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "sky.com",
+    "query": "how to",
+    "menuMs": 1150,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 701
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "psychologytoday.com",
+    "query": "2024",
+    "menuMs": 1202,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 593
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "thetimes.co.uk",
+    "query": "best",
+    "menuMs": 1453,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 547
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "berkeley.edu",
+    "query": "guide",
+    "menuMs": 1317,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 516
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "arxiv.org",
+    "query": "review",
+    "menuMs": 650,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 860
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "usnews.com",
+    "query": "how to",
+    "menuMs": 1347,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 584
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "mega.nz",
+    "query": "2024",
+    "menuMs": 1180,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 656
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "abc.com",
+    "query": "best",
+    "menuMs": 1180,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 624
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "alibaba.com",
+    "query": "guide",
+    "menuMs": 619,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 269
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "iso.org",
+    "query": "review",
+    "menuMs": 1213,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 632
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "thoughtco.com",
+    "query": "how to",
+    "menuMs": 1299,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 729
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "zdf.de",
+    "query": "2024",
+    "menuMs": 1293,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 717
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "billboard.com",
+    "query": "best",
+    "menuMs": 1236,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 693
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "investopedia.com",
+    "query": "guide",
+    "menuMs": 1242,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 555
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "ebay.de",
+    "query": "review",
+    "menuMs": 1250,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 779
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "evernote.com",
+    "query": "how to",
+    "menuMs": 1260,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 683
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "medicalnewstoday.com",
+    "query": "2024",
+    "menuMs": 1152,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 579
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "nicovideo.jp",
+    "query": "best",
+    "menuMs": 1283,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 612
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "goal.com",
+    "query": "guide",
+    "menuMs": 1241,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 596
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "repubblica.it",
+    "query": "review",
+    "menuMs": 1239,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 589
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "usgs.gov",
+    "query": "how to",
+    "menuMs": 1142,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 726
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "biblegateway.com",
+    "query": "2024",
+    "menuMs": 1205,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 597
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "vox.com",
+    "query": "best",
+    "menuMs": 1263,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 624
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "unicef.org",
+    "query": "guide",
+    "menuMs": 1220,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 661
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "nfl.com",
+    "query": "review",
+    "menuMs": 1364,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 683
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "rollingstone.com",
+    "query": "how to",
+    "menuMs": 1153,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 624
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "last.fm",
+    "query": "2024",
+    "menuMs": 1303,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 566
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "ftc.gov",
+    "query": "best",
+    "menuMs": 1203,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 606
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "sfgate.com",
+    "query": "guide",
+    "menuMs": 1211,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 575
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "utexas.edu",
+    "query": "review",
+    "menuMs": 1188,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 534
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "answers.com",
+    "query": "how to",
+    "menuMs": 1275,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 679
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "frontiersin.org",
+    "query": "2024",
+    "menuMs": 1236,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 651
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "fifa.com",
+    "query": "best",
+    "menuMs": 1189,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 611
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "zdnet.com",
+    "query": "guide",
+    "menuMs": 1160,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 580
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "mdpi.com",
+    "query": "review",
+    "menuMs": 1195,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 608
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "apnews.com",
+    "query": "how to",
+    "menuMs": 1199,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 601
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "upenn.edu",
+    "query": "2024",
+    "menuMs": 1286,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 562
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "hilton.com",
+    "query": "best",
+    "menuMs": 1188,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 577
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "asahi.com",
+    "query": "guide",
+    "menuMs": 1266,
+    "first": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 15,
+      "learned": false,
+      "why": "no_rows",
+      "ms": 45321
+    },
+    "second": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 15,
+      "learned": false,
+      "why": "no_rows",
+      "ms": 4632
+    }
+  },
+  {
+    "domain": "thedailybeast.com",
+    "query": "review",
+    "menuMs": 1204,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 32105
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "nymag.com",
+    "query": "how to",
+    "menuMs": 1203,
+    "first": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 15,
+      "learned": true,
+      "why": null,
+      "ms": 44513
+    },
+    "second": {
+      "ok": true,
+      "via": "replay",
+      "kind": "list",
+      "count": 15,
+      "learned": null,
+      "why": null,
+      "ms": 492
+    }
+  },
+  {
+    "domain": "box.com",
+    "query": "2024",
+    "menuMs": 1270,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 26153
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "newyorker.com",
+    "query": "best",
+    "menuMs": 1211,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 28040
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "target.com",
+    "query": "guide",
+    "menuMs": 601,
+    "first": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 15,
+      "learned": false,
+      "why": "no_rows",
+      "ms": 28349
+    },
+    "second": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 15,
+      "learned": false,
+      "why": "no_rows",
+      "ms": 18904
+    }
+  },
+  {
+    "domain": "dribbble.com",
+    "query": "review",
+    "menuMs": 1187,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 26346
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "nba.com",
+    "query": "how to",
+    "menuMs": 30044,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 1565
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "mayoclinic.org",
+    "query": "2024",
+    "menuMs": 21262,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 323
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "scmp.com",
+    "query": "best",
+    "menuMs": 32955,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 468
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "stackoverflow.com",
+    "query": "guide",
+    "menuMs": 594,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 229
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "ucla.edu",
+    "query": "review",
+    "menuMs": 11610,
+    "first": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 6,
+      "learned": true,
+      "why": null,
+      "ms": 5100
+    },
+    "second": {
+      "ok": true,
+      "via": "replay",
+      "kind": "list",
+      "count": 6,
+      "learned": null,
+      "why": null,
+      "ms": 413
+    }
+  },
+  {
+    "domain": "flickr.com",
+    "query": "how to",
+    "menuMs": 30423,
+    "first": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 12546
+    },
+    "second": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 13509
+    }
+  },
+  {
+    "domain": "udemy.com",
+    "query": "2024",
+    "menuMs": 28088,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 10430
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "ndtv.com",
+    "query": "best",
+    "menuMs": 33765,
+    "first": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 15,
+      "learned": true,
+      "why": null,
+      "ms": 74578
+    },
+    "second": {
+      "ok": true,
+      "via": "replay",
+      "kind": "list",
+      "count": 15,
+      "learned": null,
+      "why": null,
+      "ms": 1223
+    }
+  },
+  {
+    "domain": "behance.net",
+    "query": "guide",
+    "menuMs": 21616,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 6543
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "xbox.com",
+    "query": "review",
+    "menuMs": 17813,
+    "first": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 6,
+      "learned": false,
+      "why": "no_rows",
+      "ms": 7902
+    },
+    "second": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 1539
+    }
+  },
+  {
+    "domain": "dell.com",
+    "query": "how to",
+    "menuMs": 25077,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 38421
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "people.com",
+    "query": "2024",
+    "menuMs": 22382,
+    "first": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 35981
+    },
+    "second": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 16716
+    }
+  },
+  {
+    "domain": "history.com",
+    "query": "best",
+    "menuMs": 20627,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 27614
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "etsy.com",
+    "query": "guide",
+    "menuMs": 450,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 18505
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "bestbuy.com",
+    "query": "review",
+    "menuMs": 476,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 247
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "homedepot.com",
+    "query": "how to",
+    "menuMs": 524,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 5317
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "zappos.com",
+    "query": "2024",
+    "menuMs": 465,
+    "first": {
+      "ok": true,
+      "via": "replay",
+      "kind": "list",
+      "count": 15,
+      "learned": null,
+      "why": null,
+      "ms": 3231
+    },
+    "second": {
+      "ok": true,
+      "via": "replay",
+      "kind": "list",
+      "count": 15,
+      "learned": null,
+      "why": null,
+      "ms": 923
+    }
+  },
+  {
+    "domain": "crates.io",
+    "query": "best",
+    "menuMs": 546,
+    "first": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 20634
+    },
+    "second": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 2075
+    }
+  },
+  {
+    "domain": "pypi.org",
+    "query": "guide",
+    "menuMs": 239,
+    "first": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 1,
+      "learned": null,
+      "why": null,
+      "ms": 3687
+    },
+    "second": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 1,
+      "learned": null,
+      "why": null,
+      "ms": 17210
+    }
+  },
+  {
+    "domain": "npmjs.com",
+    "query": "review",
+    "menuMs": 226,
+    "first": {
+      "ok": true,
+      "via": "replay",
+      "kind": "list",
+      "count": 9,
+      "learned": null,
+      "why": null,
+      "ms": 1981
+    },
+    "second": {
+      "ok": true,
+      "via": "replay",
+      "kind": "list",
+      "count": 9,
+      "learned": null,
+      "why": null,
+      "ms": 970
+    }
+  },
+  {
+    "domain": "gitlab.com",
+    "query": "how to",
+    "menuMs": 520,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 228
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "producthunt.com",
+    "query": "2024",
+    "menuMs": 485,
+    "first": {
+      "ok": false,
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 234
+    },
+    "second": {
+      "ok": false
+    }
+  },
+  {
+    "domain": "scholar.google.com",
+    "query": "best",
+    "menuMs": 216,
+    "first": {
+      "ok": true,
+      "via": "replay",
+      "kind": "list",
+      "count": 7,
+      "learned": null,
+      "why": null,
+      "ms": 962
+    },
+    "second": {
+      "ok": true,
+      "via": "replay",
+      "kind": "list",
+      "count": 7,
+      "learned": null,
+      "why": null,
+      "ms": 843
+    }
+  },
+  {
+    "domain": "letterboxd.com",
+    "query": "guide",
+    "menuMs": 533,
+    "first": {
+      "ok": true,
+      "via": "browser",
+      "kind": "page",
+      "count": 1,
+      "learned": null,
+      "why": [
+        "search: session_fetch_failed"
+      ],
+      "ms": 39978
+    },
+    "second": {
+      "ok": true,
+      "via": "browser",
+      "kind": "page",
+      "count": 0,
+      "learned": null,
+      "why": [
+        "search: status_403"
+      ],
+      "ms": 39282
+    }
+  },
+  {
+    "domain": "imgur.com",
+    "query": "review",
+    "menuMs": 36911,
+    "first": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 14926
+    },
+    "second": {
+      "ok": true,
+      "via": "browser",
+      "kind": "list",
+      "count": 0,
+      "learned": null,
+      "why": null,
+      "ms": 2934
+    }
+  }
+]
